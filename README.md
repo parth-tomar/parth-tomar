@@ -1,9 +1,8 @@
 <!-- You found this secret, Grats! 👏 -->
 <!--
-My secret info 👀 
-
+🔑 Some details about me:
 - I am 19 years old, attending college @SRCC, Delhi
-- I sketch, game, listen to music and travel around the city
+- I sketch, listen to music and love to travel around the city
 -->
 
 ## Hello, I am Parth! <img src="https://github.com/parth-tomar/parth-tomar/blob/main/WaveIcon.gif" width="30px">
@@ -13,7 +12,7 @@ My secret info 👀
 **`Business Development & Consulting`**
 
 * 📊 Languages: JavaScript, Python
-* 💻 My other software related interests: AI, Financial modelling, Equity Reports, Coding tools, Video-editing
+* 💻 My other software related interests: AI, Financial modelling, Equity Reports, Coding tools, Video-editing, Graphic Design
 * 🎵 An, I love hip-hop music
 
 ### Skills & Tools 🖱️
