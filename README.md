@@ -11,13 +11,13 @@
 
 **`Business Development & Consulting`**
 
-* 📊 Languages: JavaScript, Python
-* 💻 My other software related interests: AI, Financial modelling, Equity Reports, Coding tools, Video-editing, Graphic Design
-* 🎵 An, I love hip-hop music
+* 📊 Languages: JavaScript, Python.
+* 💻 Other software interests: AI, Financial modelling, Equity Reports, Video-editing, Graphic Design, Coding tools.
+* 🎵 I love hip-hop music.
 
 ### Skills & Tools 🖱️
 
-I also love discovering and getting more information about new languages or frameworks for my upcoming projects.
+I love discovering more information about new languages and frameworks for my upcoming projects.
 
 <p align="left"> 
     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
